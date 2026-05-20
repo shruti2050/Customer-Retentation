@@ -116,6 +116,20 @@ The project can be deployed using:
 
 ---
 
+## Screenshots
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Analytics Section
+
+![Analytics](screenshots/analytics.png)
+
+### Prediction Result
+
+![Prediction](screenshots/prediction.png)
+
 ## Author
 
 Shruti Joshi
